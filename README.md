@@ -7,7 +7,7 @@ I am a full-stack software engineer leveraging AI tools and building scalable we
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://streak-stats.demolab.com?user=VentsislavAntov&theme=dark&hide_border=true" />
+  <img height="180em" src="https://streak-stats.demolab.com?user=VentsislavAntov&theme=dark&hide_border=true&v=2" />
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VentsislavAntov&layout=compact&theme=tokyonight&hide_border=true&custom_title=Top%20Languages%20(Private%20Repos)" />
 </p>
 
